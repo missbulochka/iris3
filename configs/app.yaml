@@ -1,0 +1,10 @@
+app:
+  endpoints:
+    - name: "endpoint1"
+      url: "http://localhost:8080"
+      access_key: "123"
+      secret_key: "123"
+    - name: "endpoint2"
+      url: "http://localhost:8081"
+      access_key: "1234"
+      secret_key: "1234"
